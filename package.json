@@ -1,0 +1,27 @@
+{
+  "name": "extraction-moku",
+  "version": "1.0.0",
+  "description": "Extraction Pipeline for MoKu",
+  "type": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sustainability-zhaw/extraction-moku.git"
+  },
+  "author": "",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/sustainability-zhaw/extraction-moku/issues"
+  },
+  "homepage": "https://github.com/sustainability-zhaw/extraction-moku#readme",
+  "dependencies": {
+    "amqplib": "^0.10.9",
+    "defu": "^6.1.4",
+    "graphql": "^16.11.0",
+    "graphql-request": "^7.2.0",
+    "rascal": "^20.1.1",
+    "service_logger": "github:phish108/node-service-logger#5da8533"
+  }
+}
